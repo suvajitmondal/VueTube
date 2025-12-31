@@ -1,9 +1,10 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue';
+// import HelloWorld from './components/HelloWorld.vue';
+import Books from './components/Books.vue';
 </script>
 
 <template>
-  <HelloWorld/>
+  <Books/>
 </template>
 
 <style scoped>
